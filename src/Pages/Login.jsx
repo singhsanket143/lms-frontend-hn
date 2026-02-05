@@ -6,7 +6,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import HomeLayout from '../Layouts/HomeLayout';
 import { login } from '../Redux/Slices/AuthSlice';
 
-function Signup() {
+function Login() {
 
     const dispatch = useDispatch();
     const navigate = useNavigate();
@@ -88,4 +88,4 @@ function Signup() {
     );
 }
 
-export default Signup;
+export default Login;
