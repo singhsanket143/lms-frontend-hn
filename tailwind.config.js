@@ -1,9 +1,8 @@
-/** @type {import('tailwindcss').Config} */
+/**@type{import('tailwindcss').config} */
 export default {
-  content: ["./index.html", "./src/**/*.{html,js,jsx,ts,tsx}"],
-  theme: {
+  content: ['./src/**/*.{html,js,ts,jsx,tsx}'],
+   theme: {
     extend: {},
-  },
-  plugins: [require("daisyui"), require("@tailwindcss/line-clamp")],
-}
-
+   },
+   plugins: [],
+   }
