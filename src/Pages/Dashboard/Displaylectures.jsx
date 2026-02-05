@@ -24,8 +24,8 @@ function Displaylectures() {
     useEffect(() => {
         console.log(state);
         if(!state) navigate("/courses");
-        dispatch(getCourseLectures(state._id));
-    }, []);
+        if(state) dispatch(getCourseLectures(state._id));
+    }, [dispatch, navigate, state]);
 
     return (
         <HomeLayout>

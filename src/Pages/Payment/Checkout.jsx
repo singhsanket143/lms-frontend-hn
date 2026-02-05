@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useCallback, useEffect } from "react";
 import toast from "react-hot-toast";
 import { BiRupee } from "react-icons/bi";
 import { useDispatch, useSelector } from "react-redux";
@@ -50,14 +50,14 @@ function Checkout() {
         paymentObject.open();
     }
 
-    async function load() {
+    const load = useCallback(async () => {
         await dispatch(getRazorPayId());
         await dispatch(purchaseCourseBundle());
-    }
+    }, [dispatch]);
 
     useEffect(() => {
         load();
-    }, []);
+    }, [load]);
 
     return (
         <HomeLayout>

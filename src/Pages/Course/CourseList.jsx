@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useCallback, useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 
 import CourseCard from "../../Components/CourseCard";
@@ -10,13 +10,13 @@ function CourseList() {
 
     const {courseData} = useSelector((state) => state.course);
 
-    async function loadCourses() {
+    const loadCourses = useCallback(async () => {
         await dispatch(getAllCourses());
-    }
+    }, [dispatch]);
 
     useEffect(() => {
         loadCourses();
-    }, []);
+    }, [loadCourses]);
 
     return (
         <HomeLayout>

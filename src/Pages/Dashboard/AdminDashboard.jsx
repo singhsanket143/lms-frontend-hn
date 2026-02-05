@@ -74,7 +74,7 @@ function AdminDashboard() {
                 await dispatch(getPaymentRecord())
             }
         )()
-    }, [])
+    }, [dispatch])
 
     return (
         <HomeLayout>
