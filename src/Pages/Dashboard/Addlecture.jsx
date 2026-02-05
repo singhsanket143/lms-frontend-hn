@@ -62,7 +62,7 @@ function AddLecture() {
 
     useEffect(() => {
         if(!courseDetails) navigate("/courses");
-    }, [])
+    }, [courseDetails, navigate])
 
     return (
         <HomeLayout>
